@@ -1,0 +1,65 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - heading "Registration Form" [level=1] [ref=e4]
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - heading "Personal Information" [level=2] [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]: First Name *
+        - textbox "First Name *" [ref=e11]
+      - generic [ref=e13]:
+        - generic [ref=e14]: Last Name *
+        - textbox "Last Name *" [ref=e15]
+      - generic [ref=e17]:
+        - generic [ref=e18]: Email *
+        - textbox "Email *" [ref=e19]
+      - generic [ref=e21]:
+        - generic [ref=e22]: Phone Number *
+        - textbox "Phone Number *" [ref=e23]
+      - generic [ref=e25]:
+        - generic [ref=e26]: Age
+        - spinbutton "Age" [ref=e27]
+      - generic [ref=e29]:
+        - generic [ref=e30]: Gender *
+        - generic [ref=e31]:
+          - generic [ref=e32] [cursor=pointer]: Male
+          - generic [ref=e34] [cursor=pointer]: Female
+          - generic [ref=e36] [cursor=pointer]: Other
+    - generic [ref=e39]:
+      - heading "Address Information" [level=2] [ref=e40]
+      - generic [ref=e41]:
+        - generic [ref=e42]: Address
+        - textbox "Address" [ref=e43]
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: Country
+          - combobox "Country" [ref=e48]:
+            - option "Select Country" [selected]
+            - option "United States"
+            - option "Canada"
+            - option "United Kingdom"
+            - option "Australia"
+            - option "India"
+        - generic [ref=e50]:
+          - generic [ref=e51]: State
+          - combobox "State" [disabled] [ref=e52]:
+            - option "Select State" [selected]
+        - generic [ref=e54]:
+          - generic [ref=e55]: City
+          - combobox "City" [disabled] [ref=e56]:
+            - option "Select City" [selected]
+    - generic [ref=e58]:
+      - heading "Security" [level=2] [ref=e59]
+      - generic [ref=e60]:
+        - generic [ref=e61]: Password
+        - textbox "Password" [ref=e62]
+      - generic [ref=e66]:
+        - generic [ref=e67]: Confirm Password
+        - textbox "Confirm Password" [ref=e68]
+      - generic [ref=e71] [cursor=pointer]: I agree to the Terms & Conditions *
+    - generic [ref=e74]:
+      - button "Register" [disabled] [ref=e75]
+      - button "Reset" [ref=e76] [cursor=pointer]
+```

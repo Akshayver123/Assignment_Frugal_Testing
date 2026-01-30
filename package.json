@@ -1,0 +1,21 @@
+{
+  "name": "intelligent-registration-system",
+  "version": "1.0.0",
+  "description": "Intelligent Registration System with Automation Testing",
+  "main": "index.html",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "install:playwright": "playwright install",
+    "serve": "npx serve . -p 3000",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": ["registration", "form", "automation", "testing", "playwright"],
+  "author": "Frugal Testing",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "serve": "^14.2.0"
+  }
+}
